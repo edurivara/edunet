@@ -108,3 +108,33 @@ Sigmoid Activation
         ▼
      Output
 ```
+
+---
+
+## Learning & Backpropagation
+
+EduNet implements a basic gradient descent learning algorithm. Backpropagation updates weights in fully connected layers to minimize the prediction error.
+
+---
+
+## Why EduNet?
+
+- EduNet is ideal for:
+
+- Learning how neural networks work internally
+
+- Experimenting with small-scale neural networks
+
+- Teaching neural network concepts without high-level frameworks
+
+---
+
+## Future Improvements
+
+- Add support for more activation functions
+
+- Include batch processing and vectorized operations for faster training
+
+- Extend to multi-layered networks and more complex datasets
+
+- Implement momentum and adaptive learning rate optimizers
